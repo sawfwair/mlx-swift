@@ -315,7 +315,7 @@ let cmlx = Target.target(
         .headerSearchPath("mlx-c"),
         .headerSearchPath("json/single_include/nlohmann"),
         .headerSearchPath("fmt/include"),
-        .define("MLX_VERSION", to: "\"0.32.4\""),
+        .define("MLX_VERSION", to: "\"0.32.5\""),
     ],
     linkerSettings: linkerSettings,
     plugins: cudaBuildPlugins,

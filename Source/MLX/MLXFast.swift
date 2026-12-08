@@ -4,6 +4,20 @@ import Cmlx
 
 public enum MLXFast {
 
+    /// Selects generation-17 affine NAX kernels for compatible quantized matmuls
+    /// created by a synchronous graph-building closure.
+    ///
+    /// MLX captures the setting when it builds each operation, so later
+    /// asynchronous evaluation uses the same policy.
+    public static func withAffineNAXOnGeneration17<Result>(
+        _ enabled: Bool,
+        _ body: () throws -> Result
+    ) rethrows -> Result {
+        let previous = mlx_fast_set_affine_nax_on_generation_17(enabled)
+        defer { mlx_fast_set_affine_nax_on_generation_17(previous) }
+        return try body()
+    }
+
     /// Optimized implementation of `NN.RoPE`.
     ///
     /// Used like this:
