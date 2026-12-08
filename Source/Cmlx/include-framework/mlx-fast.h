@@ -12,6 +12,8 @@
 
 namespace mlx::core::fast {
 
+MLX_API bool set_affine_nax_on_generation_17(bool enabled) noexcept;
+
 MLX_API array rms_norm(
     const array& x,
     const std::optional<array>& weight,

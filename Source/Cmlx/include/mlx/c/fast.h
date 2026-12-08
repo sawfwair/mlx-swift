@@ -28,6 +28,8 @@ extern "C" {
  */
 /**@{*/
 
+bool mlx_fast_set_affine_nax_on_generation_17(bool enabled);
+
 int mlx_fast_cross_entropy(
     mlx_array* res,
     const mlx_array logits,

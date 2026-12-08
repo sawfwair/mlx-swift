@@ -71,3 +71,10 @@ sources or inference arithmetic.
 Both Swift manifests exclude the C-binding standalone tests from the Cmlx
 library target. They remain available through the binding's opt-in CTest
 configuration and do not introduce an executable entry point into Swift apps.
+
+## MLX v0.32.5 integration
+
+The core incorporates upstream v0.32.5. The SwiftPM JIT sources and AOT Metal
+tree come from that core. The C bridge preserves the existing attention API
+with an unbounded window and exposes the scoped generation-17 affine NAX
+policy. Swift captures the policy as part of each graph operation.
