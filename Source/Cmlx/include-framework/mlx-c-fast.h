@@ -28,6 +28,7 @@ extern "C" {
  */
 /**@{*/
 
+/* These scoped preferences apply to graphs built on the calling thread. */
 bool mlx_fast_set_affine_nax_on_generation_17(bool enabled);
 
 int mlx_fast_cross_entropy(
